@@ -2,7 +2,7 @@ name: Upstream status
 
 on:
   schedule:
-    - cron: "0 6 * * *"
+    - cron: "17 * * * *"
   workflow_dispatch:
   push:
     branches: [main]
@@ -25,13 +25,15 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Count commits ahead of and behind upstream
+      - name: Count commits ahead of and behind upstream, and read the checks
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
         run: python3 .github/upstream-status.py
 
       - name: Commit the table if it changed
         run: |
           # Only the timestamp changing is not worth a commit
-          if git diff --quiet -I '^<sub>Checked daily' -- profile/README.md; then
+          if git diff --quiet -I '^<sub>Checked hourly' -- profile/README.md; then
             echo "Nothing changed"
             exit 0
           fi
