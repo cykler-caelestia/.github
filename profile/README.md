@@ -38,13 +38,7 @@ option.
 | [**lib**](https://github.com/cykler-caelestia/lib) | The C++ library the shell and the CLI are built on: config, colour schemes, wallpapers, screenshots and recording |
 | [**plugins**](https://github.com/cykler-caelestia/plugins) | Add-ons that live outside the shell, starting with an SDDM login screen in your colours |
 
-Each repo can be worked on on its own. Issues and pull requests go to the repo they are about; if you
-are not sure which, open it on the [shell](https://github.com/cykler-caelestia/shell/issues).
-
 ## Upstream status
-
-How each repo stands against the [Caelestia](https://github.com/caelestia-dots) repo it follows. Behind
-means upstream has commits we have not merged yet.
 
 <!-- upstream-status:start -->
 | Repo | Follows | Status |
@@ -53,7 +47,7 @@ means upstream has commits we have not merged yet.
 | [**cli**](https://github.com/cykler-caelestia/cli) | [caelestia-dots/cli](https://github.com/caelestia-dots/cli) | ✅ Up to date (3 ahead) |
 | [**lib**](https://github.com/cykler-caelestia/lib) | [caelestia-dots/lib](https://github.com/caelestia-dots/lib) | ✅ Up to date (1 ahead) |
 | [**dotfiles**](https://github.com/cykler-caelestia/dotfiles) | [caelestia-dots/caelestia](https://github.com/caelestia-dots/caelestia) | ✅ Up to date (112 ahead) |
-| [**plugins**](https://github.com/cykler-caelestia/plugins) | - | Our own, nothing to follow |
+| [**plugins**](https://github.com/cykler-caelestia/plugins) | - | No Upstream |
 
 <sub>Checked daily. Last change 21 December 2026, 12:06 UTC.</sub>
 <!-- upstream-status:end -->
