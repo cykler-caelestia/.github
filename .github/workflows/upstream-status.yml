@@ -1,0 +1,41 @@
+name: Upstream status
+
+on:
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/upstream-status.py
+      - .github/workflows/upstream-status.yml
+
+permissions: {}
+
+concurrency:
+  group: upstream-status
+  cancel-in-progress: true
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write # Commits the refreshed table to profile/README.md
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Count commits ahead of and behind upstream
+        run: python3 .github/upstream-status.py
+
+      - name: Commit the table if it changed
+        run: |
+          # Only the timestamp changing is not worth a commit
+          if git diff --quiet -I '^<sub>Checked daily' -- profile/README.md; then
+            echo "Nothing changed"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: update upstream status" -- profile/README.md
+          git push
