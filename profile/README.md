@@ -43,13 +43,13 @@ option.
 <!-- upstream-status:start -->
 | Repo | Follows | Status | Checks |
 |---|---|---|---|
-| [**shell**](https://github.com/cykler-caelestia/shell) | [caelestia-dots/shell](https://github.com/caelestia-dots/shell) | ✅ Up to date (1782 ahead) | [❌ 1 failing](https://github.com/cykler-caelestia/shell/actions) |
+| [**shell**](https://github.com/cykler-caelestia/shell) | [caelestia-dots/shell](https://github.com/caelestia-dots/shell) | ⚠️ 1 behind, 1782 ahead | [❌ 1 failing](https://github.com/cykler-caelestia/shell/actions) |
 | [**cli**](https://github.com/cykler-caelestia/cli) | [caelestia-dots/cli](https://github.com/caelestia-dots/cli) | ✅ Up to date (3 ahead) | [✅ Passing](https://github.com/cykler-caelestia/cli/actions) |
 | [**lib**](https://github.com/cykler-caelestia/lib) | [caelestia-dots/lib](https://github.com/caelestia-dots/lib) | ✅ Up to date (1 ahead) | [✅ Passing](https://github.com/cykler-caelestia/lib/actions) |
 | [**dotfiles**](https://github.com/cykler-caelestia/dotfiles) | [caelestia-dots/caelestia](https://github.com/caelestia-dots/caelestia) | ✅ Up to date (112 ahead) | No checks |
 | [**plugins**](https://github.com/cykler-caelestia/plugins) | - | Our own, nothing to follow | No checks |
 
-<sub>Checked hourly. Last change 23 December 2026, 00:31 UTC.</sub>
+<sub>Checked hourly. Last change 23 December 2026, 15:49 UTC.</sub>
 <!-- upstream-status:end -->
 
 ## Showcase
