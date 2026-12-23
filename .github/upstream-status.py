@@ -17,7 +17,7 @@ import sys
 import tempfile
 import urllib.request
 
-ORG = "cykler-caelestia"
+ORG = "novae-dots"
 
 # Each repo here, and the caelestia-dots repo it follows (None when it has no upstream)
 REPOS = [
