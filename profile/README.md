@@ -43,13 +43,13 @@ option.
 <!-- upstream-status:start -->
 | Repo | Follows | Status | Checks |
 |---|---|---|---|
-| [**shell**](https://github.com/novae-dots/shell) | [caelestia-dots/shell](https://github.com/caelestia-dots/shell) | ✅ Up to date (1838 ahead) | [✅ Passing](https://github.com/novae-dots/shell/actions) |
+| [**shell**](https://github.com/novae-dots/shell) | [caelestia-dots/shell](https://github.com/caelestia-dots/shell) | ✅ Up to date (1848 ahead) | [✅ Passing](https://github.com/novae-dots/shell/actions) |
 | [**cli**](https://github.com/novae-dots/cli) | [caelestia-dots/cli](https://github.com/caelestia-dots/cli) | ⚠️ 1 behind, 7 ahead | [✅ Passing](https://github.com/novae-dots/cli/actions) |
 | [**lib**](https://github.com/novae-dots/lib) | [caelestia-dots/lib](https://github.com/caelestia-dots/lib) | ✅ Up to date (6 ahead) | [✅ Passing](https://github.com/novae-dots/lib/actions) |
 | [**dotfiles**](https://github.com/novae-dots/dotfiles) | [caelestia-dots/caelestia](https://github.com/caelestia-dots/caelestia) | ✅ Up to date (126 ahead) | No checks |
 | [**plugins**](https://github.com/novae-dots/plugins) | - | Our own, nothing to follow | [✅ Passing](https://github.com/novae-dots/plugins/actions) |
 
-<sub>Checked hourly. Last change 26 December 2026, 10:05 UTC.</sub>
+<sub>Checked hourly. Last change 26 December 2026, 16:27 UTC.</sub>
 <!-- upstream-status:end -->
 
 ## Showcase
